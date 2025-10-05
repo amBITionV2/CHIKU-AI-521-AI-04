@@ -1,0 +1,13 @@
+flask==3.0.0
+flask-cors==4.0.0
+pandas
+sqlalchemy
+psycopg2-binary
+groq
+python-dotenv
+pillow
+pytesseract
+opencv-python
+streamlit
+langchain-community
+langchain-groq
