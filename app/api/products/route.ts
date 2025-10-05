@@ -3,12 +3,12 @@ import { Pool } from "pg"
 
 // Database connection configuration
 const pool = new Pool({
-  user: "avnadmin",
-  password: "AVNS_qCCigqrulUtrmu6J63J",
-  host: "pg-200703a-tarunr1234333-ba09.e.aivencloud.com",
-  port: 15738,
-  database: "defaultdb",
-  ssl: { rejectUnauthorized: false }
+  user: process.env.DB_USER || "avnadmin",
+  password: process.env.DB_PASSWORD,
+  host: process.env.DB_HOST,
+  port: parseInt(process.env.DB_PORT || "15738"),
+  database: process.env.DB_NAME || "defaultdb",
+  ssl: process.env.DB_SSL === "true" ? { rejectUnauthorized: false } : false
 })
 
 type Product = {

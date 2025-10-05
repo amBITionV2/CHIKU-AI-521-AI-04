@@ -24,8 +24,8 @@ st.markdown("### Chat with your database tables using natural language!")
 # ═══════════════════════════════════════════════════════════════════
 # 2️⃣ YOUR CREDENTIALS
 # ═══════════════════════════════════════════════════════════════════
-GROQ_API_KEY = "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"
-DB_URI = "postgres://avnadmin:AVNS_qCCigqrulUtrmu6J63J@pg-200703a-tarunr1234333-ba09.e.aivencloud.com:15738/defaultdb?sslmode=require"
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "your_groq_api_key_here")
+DB_URI = os.getenv("DB_URI", "postgres://username:password@host:port/database?sslmode=require")
 
 os.environ["GROQ_API_KEY"] = GROQ_API_KEY
 db_uri = DB_URI.replace("postgres://", "postgresql://")

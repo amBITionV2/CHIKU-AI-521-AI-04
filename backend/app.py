@@ -29,7 +29,7 @@ app.config['MAX_CONTENT_LENGTH'] = 16 * 1024 * 1024  # 16MB max file size
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 
 # Database configuration
-DB_CONN_STRING = os.getenv("DB_CONN_STRING", "postgresql+psycopg2://avnadmin:AVNS_qCCigqrulUtrmu6J63J@pg-200703a-tarunr1234333-ba09.e.aivencloud.com:15738/defaultdb?sslmode=require")
+DB_CONN_STRING = os.getenv("DB_CONN_STRING", "postgresql+psycopg2://username:password@host:port/database?sslmode=require")
 TABLE_TO_VIEW = os.getenv("TABLE_TO_VIEW", "warehouse")
 
 def allowed_file(filename):

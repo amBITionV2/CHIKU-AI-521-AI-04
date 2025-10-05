@@ -84,7 +84,7 @@ def process_receipt_image(image_path):
         try:
             # Connect to PostgreSQL
             conn = psycopg2.connect(
-                'postgres://avnadmin:AVNS_qCCigqrulUtrmu6J63J@pg-200703a-tarunr1234333-ba09.e.aivencloud.com:15738/defaultdb?sslmode=require'
+                os.getenv('DB_CONN_STRING', 'postgres://username:password@host:port/database?sslmode=require')
             )
             cur = conn.cursor()
             print("✅ Connected to database")
