@@ -1,0 +1,11 @@
+{
+  "/api/low-stock-alerts/route": "app/api/low-stock-alerts/route.js",
+  "/api/dashboard/route": "app/api/dashboard/route.js",
+  "/api/inventory/route": "app/api/inventory/route.js",
+  "/api/insights/route": "app/api/insights/route.js",
+  "/reports/page": "app/reports/page.js",
+  "/offers/page": "app/offers/page.js",
+  "/compare/page": "app/compare/page.js",
+  "/chat/page": "app/chat/page.js",
+  "/page": "app/page.js"
+}

@@ -7,7 +7,7 @@ type Dict = Record<string, string>
 
 const STRINGS: Record<Locale, Dict> = {
   en: {
-    "brand.name": "Chiku Super Mart",
+    "brand.name": "AI Powered Super Mart",
     "nav.inventory": "Inventory",
     "nav.pos": "Billing",
     "nav.ocr": "OCR",
