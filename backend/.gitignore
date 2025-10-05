@@ -1,83 +1,8 @@
-# -------------------------
-# Python
-# -------------------------
-__pycache__/
-*.py[cod]
-*$py.class
 
-# Virtual Environments
-.venv/
-venv/
-env/
-ENV/
+.venv
 *.env
-
-# Environment files
 .env
-.env.*
-*.ini
-*.cfg
 
-# IDE / Editor Settings
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
+build
+node_modules
 
-# Logs and temp files
-*.log
-*.pot
-*.pyc
-*.pyo
-*.pyd
-*.db
-*.sqlite3
-*.tmp
-*.temp
-
-# OS Generated Files
-.DS_Store
-Thumbs.db
-
-# Package directories
-dist/
-build/
-eggs/
-*.egg-info/
-.installed.cfg
-*.egg
-
-# Testing
-.coverage
-.tox/
-.nox/
-pytest_cache/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# MyPy, Pyre, Pytype
-.mypy_cache/
-.pyre/
-.pytype/
-
-# Other cache
-__pypackages__/
-.cache/
-*.bak
-*.swp
-
-# Node (if backend has frontend)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-package-lock.json
-.pnpm-debug.log
-
-# Local project files
-/secrets/
-data/
-uploads/
-media/
-tmp/
